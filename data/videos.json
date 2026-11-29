@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-29T07:27:43.078121+00:00",
+  "updated": "2026-11-29T20:30:59.593279+00:00",
   "videos": [
+    {
+      "id": "gOHf0BMbHtg",
+      "title": "Vibe Talk - Synth e Passione ",
+      "description": "È ancora necessario comprare sintetizzatori e groovebox o siamo arrivati al punto in cui possiamo finalmente costruirci le macchine che abbiamo sempre desiderato?\n\nIn questa puntata di VIBE TALK, insieme a Checco, ci lasciamo andare a una lunga chiacchierata senza filtri sul mondo della produzione musicale elettronica,",
+      "published": "2026-11-29T11:33:26+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/gOHf0BMbHtg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gOHf0BMbHtg"
+    },
+    {
+      "id": "7vG0nra7m9I",
+      "title": "Polyend Tracker - EXS Custom Firmware Testing my firmware !#technomusic #polyend #Tracker",
+      "description": "",
+      "published": "2026-11-29T09:31:44+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/7vG0nra7m9I/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7vG0nra7m9I"
+    },
     {
       "id": "Ng-4mpFs7k0",
       "title": "Polyend Tracker sviluppo il mio firmware!",
@@ -80,22 +96,6 @@
       "published": "2026-11-19T13:42:53+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/mia07YAIZ8g/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=mia07YAIZ8g"
-    },
-    {
-      "id": "kRbkBW7UrpU",
-      "title": "EXS/MT4 diventa MT6! M-VAVE FM-1 ",
-      "description": "🚀 EXS/MT4 diventa EXS/MT6!\n\nIl progetto continua a evolversi! In questo video vi racconto gli ultimi aggiornamenti del mio firmware custom per M-VAVE FM1, una piccola macchina economica che si sta trasformando in una groovebox sempre più completa e potente.\n\nGrazie al lavoro di sviluppo con ChatGPT e Codex sono riuscit",
-      "published": "2026-11-16T13:22:24+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/kRbkBW7UrpU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=kRbkBW7UrpU"
-    },
-    {
-      "id": "mpsRhZipTfI",
-      "title": "MT4 - FM1MT4 firmware, @M-VAVE #mvave #fm1 #technomusic #firmware #technomusic",
-      "description": "",
-      "published": "2026-11-14T09:52:12+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/mpsRhZipTfI/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=mpsRhZipTfI"
     }
   ]
 }
