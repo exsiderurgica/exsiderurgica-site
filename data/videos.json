@@ -1,6 +1,14 @@
 {
-  "updated": "2026-11-30T08:22:16.241036+00:00",
+  "updated": "2026-12-01T02:02:49.300900+00:00",
   "videos": [
+    {
+      "id": "NuW3NZPZfdQ",
+      "title": "EXS/MT6 - FM1MT6 firmware, link in BIO@M-VAVE #mvave #fm1 #technomusic #firmware #technomusic",
+      "description": "",
+      "published": "2026-11-30T13:15:33+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/NuW3NZPZfdQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NuW3NZPZfdQ"
+    },
     {
       "id": "gOHf0BMbHtg",
       "title": "Vibe Talk - Synth e Passione ",
@@ -88,14 +96,6 @@
       "published": "2026-11-20T21:22:03+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/0ev7fel3rLk/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=0ev7fel3rLk"
-    },
-    {
-      "id": "mia07YAIZ8g",
-      "title": "Riflessioni sull'utilizzo dell'intelligenza artificiale per la musica. ",
-      "description": "L'intelligenza artificiale sta cambiando il modo di fare musica, ma forse non nel modo in cui pensavamo.\n\nIn questo video faccio qualche riflessione a ruota libera durante la pausa pranzo, partendo dalle mie prime esperienze con Suno, passando per gli esperimenti musicali diventati virali con GNO XL, fino ad arrivare a",
-      "published": "2026-11-19T13:42:53+00:00",
-      "thumbnail": "https://i2.ytimg.com/vi/mia07YAIZ8g/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=mia07YAIZ8g"
     }
   ]
 }
