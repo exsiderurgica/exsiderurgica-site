@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-03T07:19:58.581573+00:00",
+  "updated": "2026-12-04T07:55:37.433988+00:00",
   "videos": [
+    {
+      "id": "t8g7Y2KzqTE",
+      "title": "Ableton Move - Il Paradiso del Vibe Coding",
+      "description": "Finalmente ho messo le mani su @Ableton Move, ma non per utilizzarlo esattamente come Ableton aveva previsto. 😅\n\nDopo le esperienze di sviluppo dei firmware custom per M-VAVE FM1 e Polyend Tracker, è arrivato il momento di sperimentare su una piattaforma hardware con un potenziale di elaborazione decisamente superiore.",
+      "published": "2026-12-03T13:09:11+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/t8g7Y2KzqTE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=t8g7Y2KzqTE"
+    },
     {
       "id": "V9_b6p0VNlo",
       "title": "Polyend Tracker - EXS Custom Firmware #technomusic #polyend #Tracker @Polyend",
@@ -88,14 +96,6 @@
       "published": "2026-11-21T22:57:09+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/VEWr2xomV-s/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=VEWr2xomV-s"
-    },
-    {
-      "id": "wMF5uwTC81A",
-      "title": "EXS/MT6 - FM1MT6 firmware, link in BIO @M-VAVE #mvave #fm1 #technomusic #firmware #technomusic",
-      "description": "",
-      "published": "2026-11-20T22:54:43+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/wMF5uwTC81A/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wMF5uwTC81A"
     }
   ]
 }
