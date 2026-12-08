@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-08T01:59:34.549849+00:00",
+  "updated": "2026-12-08T18:25:46.499709+00:00",
   "videos": [
+    {
+      "id": "K9EYE2M-wOQ",
+      "title": "Ableton Move EXS custom Firmware @Ableton #technomusic  #abletonmove #customfirmware",
+      "description": "",
+      "published": "2026-12-08T13:35:38+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/K9EYE2M-wOQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=K9EYE2M-wOQ"
+    },
     {
       "id": "t8g7Y2KzqTE",
       "title": "Ableton Move - Il Paradiso del Vibe Coding",
@@ -88,14 +96,6 @@
       "published": "2026-11-22T08:38:40+00:00",
       "thumbnail": "https://i1.ytimg.com/vi/pz3S-aSh1wY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=pz3S-aSh1wY"
-    },
-    {
-      "id": "VEWr2xomV-s",
-      "title": "EXS/MT6 - FM1MT6 firmware, link in BIO @M-VAVE #mvave #fm1 #technomusic #firmware #technomusic",
-      "description": "",
-      "published": "2026-11-21T22:57:09+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/VEWr2xomV-s/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=VEWr2xomV-s"
     }
   ]
 }
