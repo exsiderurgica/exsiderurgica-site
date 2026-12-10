@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-10T03:01:20.583494+00:00",
+  "updated": "2026-12-10T22:43:08.976023+00:00",
   "videos": [
+    {
+      "id": "rWHlz8jtWsY",
+      "title": "MT4 - FM1MT4 firmware, link in BIO @M-VAVE #mvave #fm1 #technomusic #firmware #technomusic",
+      "description": "",
+      "published": "2026-12-10T12:59:25+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/rWHlz8jtWsY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rWHlz8jtWsY"
+    },
     {
       "id": "QsHP1oRalHE",
       "title": "M-VAVE FM-1 - EXS da MT6 a MT4, chiudo la V1 e andiamo avanti!",
@@ -88,14 +96,6 @@
       "published": "2026-11-24T12:59:19+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/SbkcdchZzsE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=SbkcdchZzsE"
-    },
-    {
-      "id": "Z3qcydVkHyA",
-      "title": "EXS/MT6 - FM1MT6 firmware, link in BIO @M-VAVE #mvave #fm1 #technomusic #firmware #technomusic",
-      "description": "",
-      "published": "2026-11-23T22:16:30+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/Z3qcydVkHyA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Z3qcydVkHyA"
     }
   ]
 }
