@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T11:22:01.985647+00:00",
+  "updated": "2026-12-10T03:01:20.583494+00:00",
   "videos": [
+    {
+      "id": "QsHP1oRalHE",
+      "title": "M-VAVE FM-1 - EXS da MT6 a MT4, chiudo la V1 e andiamo avanti!",
+      "description": "M-VAVE FM-1 | EXS/MT4 V1.0 GOLD – Meno voci, più stabilità.\n\nDopo settimane di sviluppo, sperimentazione e test, EXS/MT6 torna ad essere EXS/MT4, raggiungendo finalmente la sua prima versione stabile.\n\nNon un semplice passo indietro, ma una scelta necessaria per trovare il giusto equilibrio tra potenza sonora, libertà ",
+      "published": "2026-12-09T13:37:17+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/QsHP1oRalHE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QsHP1oRalHE"
+    },
+    {
+      "id": "DEt4X0waMfE",
+      "title": "Ableton Move Testing EXS custom Firmware @ableton#technomusic  #abletonmove #customfirmware",
+      "description": "",
+      "published": "2026-12-09T12:23:17+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/DEt4X0waMfE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=DEt4X0waMfE"
+    },
     {
       "id": "K9EYE2M-wOQ",
       "title": "Ableton Move EXS custom Firmware @Ableton #technomusic  #abletonmove #customfirmware",
@@ -80,22 +96,6 @@
       "published": "2026-11-23T22:16:30+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/Z3qcydVkHyA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Z3qcydVkHyA"
-    },
-    {
-      "id": "pq25lcHRdZU",
-      "title": "Intervista a Ciro GPT: il futuro di MTx sulla M-VAVE FM-1",
-      "description": "Oggi facciamo una chiacchierata un po' diversa: vi presento Ciro, il mio assistente AI, con cui sto portando avanti lo sviluppo del firmware personalizzato EXS/MT6 per M-VAVE FM-1.\n\nUna macchinetta da circa 50€ che continua a regalarmi soddisfazioni, ma che inevitabilmente comincia a mostrare i suoi limiti.\n\nNegli ulti",
-      "published": "2026-11-23T13:44:47+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/pq25lcHRdZU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=pq25lcHRdZU"
-    },
-    {
-      "id": "pz3S-aSh1wY",
-      "title": "EXS/MT6 - 2 FM-1+ Modular Synth - Techno Jam ",
-      "description": "Testing EXS/FM6 with modular gear.\n\nEXS/MT6:\nhttps://exsiderurgica.github.io/turing-groovebox-site/mt6/\n\n\nEXSIDERURGICA:",
-      "published": "2026-11-22T08:38:40+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/pz3S-aSh1wY/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=pz3S-aSh1wY"
     }
   ]
 }
