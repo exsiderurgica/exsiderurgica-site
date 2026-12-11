@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-10T22:43:08.976023+00:00",
+  "updated": "2026-12-11T15:05:59.367151+00:00",
   "videos": [
+    {
+      "id": "iqnjiemZVck",
+      "title": "Synido - Sacle Pocket - EXS/Pocket-Core Custom Firmware ",
+      "description": "Cosa succede quando Synido mi manda una piccola tastiera progettata per imparare le scale musicali?\n\nOvviamente le cambio il firmware!\n\nDopo una settimana di reverse engineering, sperimentazione e sviluppo, nasce POCKET-CORE: un firmware alternativo che trasforma la Synido Scale Pocket in una piccola macchina performat",
+      "published": "2026-12-11T13:18:28+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/iqnjiemZVck/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iqnjiemZVck"
+    },
     {
       "id": "rWHlz8jtWsY",
       "title": "MT4 - FM1MT4 firmware, link in BIO @M-VAVE #mvave #fm1 #technomusic #firmware #technomusic",
@@ -88,14 +96,6 @@
       "published": "2026-11-27T13:07:57+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/-wZJ_vClPsE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-wZJ_vClPsE"
-    },
-    {
-      "id": "SbkcdchZzsE",
-      "title": "EXS/MT6 - FM1MT6 firmware, link in BIO @M-VAVE #mvave #fm1 #technomusic #firmware #technomusic",
-      "description": "",
-      "published": "2026-11-24T12:59:19+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/SbkcdchZzsE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=SbkcdchZzsE"
     }
   ]
 }
