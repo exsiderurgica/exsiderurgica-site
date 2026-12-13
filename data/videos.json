@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-12T09:34:28.596387+00:00",
+  "updated": "2026-12-13T04:26:06.311914+00:00",
   "videos": [
+    {
+      "id": "7_pp8pu9FG8",
+      "title": "EXS/Pocket-Core custom firmware @synidotech Scale Pocket  #modularsynth #scalepocket #customfirmware",
+      "description": "",
+      "published": "2026-12-12T10:26:01+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/7_pp8pu9FG8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7_pp8pu9FG8"
+    },
     {
       "id": "Qe7YB6i6C28",
       "title": "The Ectocore & Ableton Move  EXS custom Firmware @ableton #junglemusic  #abletonmove  #junglist",
@@ -88,14 +96,6 @@
       "published": "2026-11-29T09:31:44+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/7vG0nra7m9I/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7vG0nra7m9I"
-    },
-    {
-      "id": "Ng-4mpFs7k0",
-      "title": "Polyend Tracker sviluppo il mio firmware!",
-      "description": "Ce l'ho fatta! Ho sviluppato un firmware custom per il Polyend Tracker, trasformandolo in una vera e propria groovebox generativa, riprendendo alcune delle idee sviluppate nei miei precedenti progetti TTG e MT6.\n\nIl progetto è ancora in fase sperimentale, ma le possibilità sono davvero entusiasmanti:\n\n- 8 tracce con mo",
-      "published": "2026-11-27T13:17:01+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/Ng-4mpFs7k0/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Ng-4mpFs7k0"
     }
   ]
 }
