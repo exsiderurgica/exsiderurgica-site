@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-13T21:35:49.867207+00:00",
+  "updated": "2026-12-14T14:04:15.265646+00:00",
   "videos": [
+    {
+      "id": "tVx30jvn-d8",
+      "title": "EXS/Pocket-Core custom firmware @synidotech   #junglemusic #junglist #scalepocket #dnb",
+      "description": "",
+      "published": "2026-12-14T13:08:50+00:00",
+      "thumbnail": "https://i1.ytimg.com/vi/tVx30jvn-d8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=tVx30jvn-d8"
+    },
     {
       "id": "7_pp8pu9FG8",
       "title": "EXS/Pocket-Core custom firmware @synidotech Scale Pocket  #modularsynth #scalepocket #customfirmware",
@@ -88,14 +96,6 @@
       "published": "2026-11-29T11:33:26+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/gOHf0BMbHtg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gOHf0BMbHtg"
-    },
-    {
-      "id": "7vG0nra7m9I",
-      "title": "Polyend Tracker - EXS Custom Firmware Testing my firmware !#technomusic #polyend #Tracker",
-      "description": "",
-      "published": "2026-11-29T09:31:44+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/7vG0nra7m9I/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=7vG0nra7m9I"
     }
   ]
 }
