@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-14T14:04:15.265646+00:00",
+  "updated": "2026-12-15T13:56:06.350869+00:00",
   "videos": [
+    {
+      "id": "u62FOOBfdSU",
+      "title": "Techno-Tracker + Pocket-Core @madeinpolyend @synidotech #polyend #scalepocket #junglemusic #Tracker",
+      "description": "",
+      "published": "2026-12-15T12:14:29+00:00",
+      "thumbnail": "https://i2.ytimg.com/vi/u62FOOBfdSU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=u62FOOBfdSU"
+    },
     {
       "id": "tVx30jvn-d8",
       "title": "EXS/Pocket-Core custom firmware @synidotech   #junglemusic #junglist #scalepocket #dnb",
@@ -88,14 +96,6 @@
       "published": "2026-11-30T13:15:33+00:00",
       "thumbnail": "https://i3.ytimg.com/vi/NuW3NZPZfdQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=NuW3NZPZfdQ"
-    },
-    {
-      "id": "gOHf0BMbHtg",
-      "title": "Vibe Talk - Synth e Passione ",
-      "description": "È ancora necessario comprare sintetizzatori e groovebox o siamo arrivati al punto in cui possiamo finalmente costruirci le macchine che abbiamo sempre desiderato?\n\nIn questa puntata di VIBE TALK, insieme a Checco, ci lasciamo andare a una lunga chiacchierata senza filtri sul mondo della produzione musicale elettronica,",
-      "published": "2026-11-29T11:33:26+00:00",
-      "thumbnail": "https://i4.ytimg.com/vi/gOHf0BMbHtg/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=gOHf0BMbHtg"
     }
   ]
 }
