@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T13:04:19.762109+00:00",
+  "updated": "2026-12-17T22:04:39.745156+00:00",
   "videos": [
+    {
+      "id": "Vh_-UL_tC1E",
+      "title": "EXS/Pocket-Core custom firmware @synidotech  Scale Pocket #junglemusic #junglist #scalepocket",
+      "description": "",
+      "published": "2026-12-17T20:12:54+00:00",
+      "thumbnail": "https://i3.ytimg.com/vi/Vh_-UL_tC1E/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Vh_-UL_tC1E"
+    },
+    {
+      "id": "ShuQjfaG2i4",
+      "title": "Pocket-Core – Synido Scale Pocket | Jungle Jam & Custom Firmware Beta Test ",
+      "description": "Jungle / Drum & Bass jam con Pocket-Core, il mio firmware alternativo sviluppato per Synido Scale Pocket (@synidotech  ).\n\nIl firmware è ancora in fase beta. Questa sessione di improvvisazione è un vero e proprio stress test per mettere sotto pressione la CPU, verificare la stabilità del sistema, individuare eventuali ",
+      "published": "2026-12-17T13:12:32+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/ShuQjfaG2i4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ShuQjfaG2i4"
+    },
     {
       "id": "u2P3_yvV_6c",
       "title": "Polyend Tekno-Tracker / EXS Custom Firmware ",
@@ -80,22 +96,6 @@
       "published": "2026-12-08T13:35:38+00:00",
       "thumbnail": "https://i4.ytimg.com/vi/K9EYE2M-wOQ/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=K9EYE2M-wOQ"
-    },
-    {
-      "id": "t8g7Y2KzqTE",
-      "title": "Ableton Move - Il Paradiso del Vibe Coding",
-      "description": "Finalmente ho messo le mani su @Ableton Move, ma non per utilizzarlo esattamente come Ableton aveva previsto. 😅\n\nDopo le esperienze di sviluppo dei firmware custom per M-VAVE FM1 e Polyend Tracker, è arrivato il momento di sperimentare su una piattaforma hardware con un potenziale di elaborazione decisamente superiore.",
-      "published": "2026-12-03T13:09:11+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/t8g7Y2KzqTE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=t8g7Y2KzqTE"
-    },
-    {
-      "id": "V9_b6p0VNlo",
-      "title": "Polyend Tracker - EXS Custom Firmware #technomusic #polyend #Tracker @Polyend",
-      "description": "",
-      "published": "2026-12-01T13:06:49+00:00",
-      "thumbnail": "https://i3.ytimg.com/vi/V9_b6p0VNlo/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=V9_b6p0VNlo"
     }
   ]
 }
