@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-22T23:06:14.459988+00:00",
+  "updated": "2026-12-23T13:48:39.729133+00:00",
   "videos": [
+    {
+      "id": "wGUmcqjy7Gw",
+      "title": "Sto sviluppando 4 FIRMWARE contemporaneamente… sono impazzito? ",
+      "description": "Ultimo video dell'anno, salvo imprevisti e colpi di scena!\n\nPrima di prendermi una piccola pausa vi aggiorno sui quattro firmware che sto sviluppando contemporaneamente e su dove mi sta portando questa follia del Vibe Coding.\n\n🔸 M-VAVE FM1 – EXS MT4\nSto lavorando per rendere il firmware completamente indipendente dalla",
+      "published": "2026-12-23T13:26:40+00:00",
+      "thumbnail": "https://i4.ytimg.com/vi/wGUmcqjy7Gw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wGUmcqjy7Gw"
+    },
     {
       "id": "zDylifUJQeI",
       "title": "MT4 - FM1MT4 firmware, @M-VAVE #mvave #fm1 #technomusic #firmware #technomusic",
@@ -88,14 +96,6 @@
       "published": "2026-12-09T13:37:17+00:00",
       "thumbnail": "https://i2.ytimg.com/vi/QsHP1oRalHE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=QsHP1oRalHE"
-    },
-    {
-      "id": "DEt4X0waMfE",
-      "title": "Ableton Move Testing EXS custom Firmware @ableton#technomusic  #abletonmove #customfirmware",
-      "description": "",
-      "published": "2026-12-09T12:23:17+00:00",
-      "thumbnail": "https://i1.ytimg.com/vi/DEt4X0waMfE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=DEt4X0waMfE"
     }
   ]
 }
